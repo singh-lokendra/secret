@@ -76,3 +76,7 @@ test/smoke.sh "$(which secret)"
 To release, bump `VERSION` in `bin/secret`, tag `vX.Y.Z`, push the tag, then update `url` and
 `sha256` in `Formula/secret.rb` in
 [homebrew-tap](https://github.com/singh-lokendra/homebrew-tap).
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
